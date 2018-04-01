@@ -46,15 +46,13 @@ For each dart thrown which does not count as an attempt for `19` or `20` a `miss
 accuracy_overall = (accuracy_points_20s + accuracy_points_19s) / (attempts_20s + attempts_19s + misses)
 ```
 
-
-
 ## Examples
 
 #### Example: Player accuracy after a leg
-![Accuracy Per Player After leg](/images/accuracy_leg.png)
+[[/images/accuracy_leg.png|Accuracy Per Player After leg]]
 
 #### Example:  Statistics
-![Weekly Accuracy Statistics](/images/accuracy_statistics.png)
+[[/images/accuracy_statistics.png|Weekly Accuracy Statistics]]
 
 #### Example: Player
-![Player Accuracy Statistics](/images/accuracy_player.png)
+[[/images/accuracy_player.png|Player Accuracy Statistics]]
