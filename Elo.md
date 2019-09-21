@@ -17,6 +17,7 @@ The `leg_diff_multiplier` is added to distinguish matches won/lost with a big le
 ```
 multiplier = ln(abs(PD) + 1) * (2.2 / ((P1(old)-P2(old)) * 0.001 + 2.2))
 ```
+where `PD` is the point difference of the played match
 
 
 ### Additional resources
