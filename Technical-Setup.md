@@ -1,4 +1,3 @@
-## Technical Setup
 [kcapp](https://github.com/kcapp) consists of multiple parts, each connected together. The main parts are
 
 `Frontend (views & routes)` => `Backend` => `Database`
