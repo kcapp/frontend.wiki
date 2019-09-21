@@ -1,4 +1,3 @@
-## Elo
 There are two types of [elo](https://en.wikipedia.org/wiki/Elo_rating_system) used. One for Official matches (belonging to a tournament) and one regular elo, which is changed for every 1-vs-1 match played.
 
 
