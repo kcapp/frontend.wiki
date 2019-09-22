@@ -28,7 +28,7 @@ Since there are multiple parts required to get started with development, which c
 Running this for the first time will do the following
 1. Confirm all prerequisites are met
 2. Create a new `database` running in `Docker`
-3. Populate the database with required data
+3. Run database `migrations`, and populate with required data
 4. Setup the `api`
 5. Setup the `frontend`
 6. Create simple startup scripts
