@@ -9,7 +9,7 @@ Originally the frontend was written using `pug`, but a process to migrate away f
 1. Frontend written using [MarkoJS](https://markojs.com/)
 	* All the code for can be found in the [src](https://github.com/kcapp/frontend/tree/master/src) directory
 2. A Node webserver, running [Express](https://expressjs.com/)
-	* Express contains all [routes](https://github.com/kcapp/frontend/tree/master/routes), which gives each page available for the frontend
+	* Express contains all [routes](https://github.com/kcapp/frontend/tree/master/routes) for each page
 
 Frontend communicates with the Express webserver, which again send requests to the Backend
 The Node part is also running a [socket.io](https://socket.io/) server, which is used to push scores etc.
