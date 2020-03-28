@@ -14,11 +14,11 @@ There are different types of games which can be played
 ## Game Modes
 There are multiple game modes supported. Each mode determines how many games must be played to determine a winner
 
-|            Mode            | Max Players | Possible Outcomes                      | Draw Possible |
-|:--------------------------:|-------------|----------------------------------------|---------------|
-| Single Game                | -           | 1-0, 0-1                               | No            |
-| Best of 3 / First to Win 2 | -           | 2-0, 2-1, 1-2, 0-2                     | No            |
-| Best of 5 / First to Win 3 | -           | 3-0, 3-1, 3-2, 2 -3, 1-3, 0-3          | No            |
-| Best of 7 / First to Win 4 | -           | 4-0, 4-1, 4-2, 4-3, 3-4, 2-4, 1-4, 0,4 | No            |
-| Best of 2                  | 2           | 2-0, 1-1, 0-2                          | Yes           |
-| Best of 4                  | 2           | 3-0, 3-1, 2-2, 1-3, 0-3                | Yes           |
+|            Name            | Short | Max Players | Possible Outcomes                      | Draw Possible |
+|:--------------------------:|-------|-------------|----------------------------------------|---------------|
+| Single Game                | Bo1   |  -          | 1-0, 0-1                               | No            |
+| Best of 3 / First to Win 2 | Bo3   |  -          | 2-0, 2-1, 1-2, 0-2                     | No            |
+| Best of 5 / First to Win 3 | Bo5   |  -          | 3-0, 3-1, 3-2, 2 -3, 1-3, 0-3          | No            |
+| Best of 7 / First to Win 4 | Bo7   |  -          | 4-0, 4-1, 4-2, 4-3, 3-4, 2-4, 1-4, 0,4 | No            |
+| Best of 2                  | Bo2   |  2          | 2-0, 1-1, 0-2                          | Yes           |
+| Best of 4                  | Bo4   |  2          | 3-0, 3-1, 2-2, 1-3, 0-3                | Yes           |
