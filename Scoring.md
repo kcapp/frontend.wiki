@@ -55,7 +55,7 @@ Therefore the following inputs can be used for simplified scoring
 | Miss, Miss, Miss | `0`, `0`, `0`  |
 
 ### Annotated NumPad
-[[/images/numpad_99_darts_annotated.png|Annotated 99 Darts At Numpad]]
+[[/images/numpad_99darts_annotated.png|Annotated 99 Darts At Numpad]]
 
 # Smartboard
 There is also support for scoring using a [Unicorn Smartboard](https://www.unicornsmartboard.com/smartboard.html).
