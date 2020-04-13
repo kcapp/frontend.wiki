@@ -2,8 +2,6 @@
 
 `Frontend (views & routes)` => `Backend` => `Database`
 
-Originally the frontend was written using `pug`, but a process to migrate away from this is currently ongoing.
-
 ### Frontend
 [Frontend](https://github.com/kcapp/frontend) contains two parts:
 1. Frontend written using [MarkoJS](https://markojs.com/)
@@ -36,7 +34,7 @@ Running this for the first time will do the following
 
 ### Prerequisites
 The following prerequisites must be installed before running the script
-`git`, `go`, `node`, `npm`, `docker`, `docker-compose`, `mysqlsh`, `goose` 
+`git`, `go`, `node`, `npm`, `docker`, `docker-compose`, `mysqlsh`, `goose`
 
 
 #### Installing `docker`
