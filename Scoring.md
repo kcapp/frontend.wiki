@@ -66,7 +66,7 @@ From the options menu it's also possible to enable a `Compact Mode` which will m
 ## Inputs
 Buttons are divided into three groups `singles`, `doubles`, and `triples`. There are also buttons for `Bull`, `Miss` and `Undo` last throw or visit.
 
-[[/images/numpad_annotated.png|Annotated Numpad]]
+[[/images/buttons_input.png|Buttons Input]]
 
 # Smartboard
 There is also support for scoring using a [Unicorn Smartboard](https://www.unicornsmartboard.com/smartboard.html).
