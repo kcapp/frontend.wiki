@@ -1,4 +1,4 @@
-There are two ways to input scores, either via [Keyboard](#keyboard) or [Smartboard](#smartboard)
+There are multipler ways to input scores, either via [Keyboard](#keyboard), [Buttons](#buttons) or [Smartboard](#smartboard)
 
 # Keyboard
 The easiest way to score with a keyboard is to use a Bluetooth Numpad, but a regular keyboard with (or without) NumPad can also be used.
@@ -57,8 +57,18 @@ Therefore the following inputs can be used for simplified scoring
 ### Annotated NumPad
 [[/images/numpad_99darts_annotated.png|Annotated 99 Darts At Numpad]]
 
+# Buttons
+It's also possible to use buttons for inserting scores. From the `Leg` page click `Options > Enable Button Input` to display the buttons. On a mobile device, this will be enabled by default.
+
+## Compact Mode
+From the options menu it's also possible to enable a `Compact Mode` which will make it easier to fit onto the screen when running on a smaller display, like a phone.
+
+## Inputs
+Buttons are divided into three groups `singles`, `doubles`, and `triples`. There are also buttons for `Bull`, `Miss` and `Undo` last throw or visit.
+
+[[/images/numpad_annotated.png|Annotated Numpad]]
+
 # Smartboard
 There is also support for scoring using a [Unicorn Smartboard](https://www.unicornsmartboard.com/smartboard.html).
 
 For more information about how to setup the board check the [kcapp-smartboard](https://github.com/kcapp/smartboard/wiki) repository
-
