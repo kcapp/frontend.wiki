@@ -1,3 +1,4 @@
+[[/images/banner_docker.png|kcapp and docker]]
 [Docker](https://www.docker.com/) is a easy way to get everything up and running quick.
 
 # Images
