@@ -10,9 +10,13 @@ A [docker-compose](https://docs.docker.com/compose/) file containing everything 
 ## Initialize
 Before running the _first_ time the database image must be initialized. When running an empty `linuxserver/mariadb`, it will do multiple starts and stops to initialize the `/config` and `/var/lib/mysql` directories.
 
-To initialize the database, run the following command, and wait until intialization is finished
+To initialize the database, run the following command, and wait until intialization is finished, then kill it with `CTRL+C`
 ```
 docker-compose -p kcapp run --rm db
+
+# wait for initialization to finish ...
+# stop container with CTRL+C
+^C
 ```
 
 ### Troubleshooting
@@ -29,7 +33,9 @@ docker volume rm kcapp_db kcapp_db_config
 ```
 
 ## Running
-To run all required services run
+**Note:** Make sure to [Initialize](#initialize) the database
+
+To run all required services
 ```
 docker-compose -p kcapp up -d
 ```
