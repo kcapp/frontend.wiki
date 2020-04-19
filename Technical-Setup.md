@@ -19,9 +19,11 @@ This is a API containing endpoints to start matches, create players, insert scor
 ### Database
 [Database](https://github.com/kcapp/database) is running [MySQL](https://www.mysql.com/)
 
+# Quick Start
+The simplest way to get up and running is via `Docker`, see the [Docker Section](https://github.com/kcapp/frontend/wiki/Docker) for more information
 
 # Development Getting Started
-Since there are multiple parts required to get started with development, which can be daunting at first look, a [simple script](https://github.com/kcapp/services/blob/master/installer.sh) has been created to speed up this process.
+Since there are multiple parts required to get started with development, which can be daunting at first look, a [simple script](https://github.com/kcapp/services/blob/master/installer.sh) has been created to speed up this process
 
 Running this for the first time will do the following
 1. Confirm all prerequisites are met
