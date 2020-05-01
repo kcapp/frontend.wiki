@@ -58,3 +58,6 @@ To stop the running services
 ```
 docker-compose -p kcapp down
 ```
+
+## Version
+To run a specific version of the API and Frontend set `KCAPP_FRONTEND_VERSION` and `KCAPP_API_VERSION` variables in `.env` to the required versions

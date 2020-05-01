@@ -20,5 +20,5 @@ where `PD` is the point difference of the played match
 
 
 ### Additional resources
-https://fivethirtyeight.com/features/introducing-nfl-elo-ratings/
-http://www.eloratings.net/about
+* https://fivethirtyeight.com/features/introducing-nfl-elo-ratings/
+* http://www.eloratings.net/about
