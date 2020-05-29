@@ -9,7 +9,13 @@ There are multiple types of games which can be played
 * 9 Dart Shootout
     * This type is often used as a tie breaker in tournaments. Each player starts with zero points, and throws 9 darts (3 darts at a time) and see who can score the most points. Starting player is determined by going for bull, whoever is closest determines the starting order.
 * 99 Darts at X
-    * This is a practice game where each player will throw 99 darts at a given number. Points are given for each hit, with `single` counting as `1`, `double`as `2` and `triple` as `3` points. The winner is the player with the most points once everyone has thrown 99 darts at the given number.
+    * Practice game where each player will throw 99 darts at a given number. Points are given for each hit, with `single` counting as `1`, `double`as `2` and `triple` as `3` points. The winner is the player with the most points once everyone has thrown 99 darts at the given number.
+* Around the World
+    * Practice game consisting of 21 rounds. For each round the goal is to hit the corresponding target number as many times as possible. Points are scored for `single`, `double `and `triple`, so the maximum score per round is `3 x triple`. The winner is the player with the most points after 21 rounds
+* Shanghai
+    * This is exactly the same as Around The World, except it adds another win condition. If a player is able to hit a `single`, `double` and `triple` of the current target number for a round, that player automatically wins the game, no matter the score of other players. More information can be found on [Wikipedia](https://en.wikipedia.org/wiki/Darts#Shanghai)
+* Around the Clock
+    * Practice game where the goal is to hit each number from `1` to `20` and finally `Bull` in the fewest darts possible. Each player starts with `0 points` and get `1 point` for each target hit. Winner is the player who first hits `Bullseye`. Only singles count, except for bull where both single and double is valid. More information can be found on [Wikipedia](https://en.wikipedia.org/wiki/Darts#Round_the_Clock)
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner

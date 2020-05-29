@@ -64,7 +64,7 @@ It's also possible to use buttons for inserting scores. From the `Leg` page clic
 From the options menu it's also possible to enable a `Compact Mode` which will make it easier to fit onto the screen when running on a smaller display, like a phone.
 
 ## Inputs
-Buttons are divided into three groups `singles`, `doubles`, and `triples`. There are also buttons for `Bull`, `Miss` and `Undo` last throw or visit.
+Buttons are divided into three groups `singles`, `doubles`, and `triples`. There are also buttons for `Bull`, `Miss` and `Undo` last throw or visit. Certain game types also provide a simplified input, which only show the buttons required to score for that game
 
 [[/images/buttons_input.png|Buttons Input]]
 
