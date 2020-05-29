@@ -10,7 +10,11 @@ Information
 Technical Details
 - [Technical Setup][technical]
     - [Docker][docker]
-    - [Smartboard][smartboard]
+    - [Development Quickstart][technical-quickstart]
+
+Other
+- [Smartboard][smartboard]
+
 
 [home]: https://github.com/kcapp/frontend/wiki
 [accuracy]: https://github.com/kcapp/frontend/wiki/Accuracy
@@ -19,5 +23,6 @@ Technical Details
 [scoring]: https://github.com/kcapp/frontend/wiki/Scoring
 
 [technical]: https://github.com/kcapp/frontend/wiki/Technical-Setup
+[technical-quickstart]: https://github.com/kcapp/frontend/wiki/Technical-Setup-Quickstart
 [docker]: https://github.com/kcapp/frontend/wiki/Docker
 [smartboard]: https://github.com/kcapp/smartboard/wiki

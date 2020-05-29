@@ -1,6 +1,5 @@
 There are two types of [elo](https://en.wikipedia.org/wiki/Elo_rating_system) used. One for Official matches (belonging to a tournament) and one regular elo, which is changed for every 1-vs-1 match played.
 
-
 ### Elo Calculation
 Each player starts with a default elo of `1500`, and each match played will deduct or add to this value depending on performance.
 
