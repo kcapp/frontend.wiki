@@ -1,0 +1,23 @@
+# [kcapp][home]
+General
+- [Game Types & Modes][games]
+- [Scoring][scoring]
+
+Information
+- [Accuracy][accuracy]
+- [Elo][elo]
+
+Technical Details
+- [Technical Setup][technical]
+    - [Docker][docker]
+    - [Smartboard][smartboard]
+
+[home]: https://github.com/kcapp/frontend/wiki
+[accuracy]: https://github.com/kcapp/frontend/wiki/Accuracy
+[elo]: https://github.com/kcapp/frontend/wiki/Elo
+[games]: https://github.com/kcapp/frontend/wiki/Games
+[scoring]: https://github.com/kcapp/frontend/wiki/Scoring
+
+[technical]: https://github.com/kcapp/frontend/wiki/Technical-Setup
+[docker]: https://github.com/kcapp/frontend/wiki/Docker
+[smartboard]: https://github.com/kcapp/smartboard/wiki
