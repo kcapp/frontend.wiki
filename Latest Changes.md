@@ -1,6 +1,8 @@
-# Latest Changes
+# v1.1.0
 
-# v1.0.1
+Changelog for each component can be found here
+* [Frontend](https://github.com/kcapp/frontend/blob/develop/CHANGELOG.md)
+* [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 
 ## General
 
@@ -19,21 +21,22 @@ Button input can be enabled via `Options > Enable Button Input`. On phone/tablet
 * [Wiki](https://github.com/kcapp/frontend/wiki/Scoring#buttons)
 
 ### Simplified input scoring for certain practice modes
-Disabling `NumLock` allows you to insert scores using  `1`, `2`, `3` and `0`. Simplified input is also available when scoring with buttons
+Disabling `NumLock` allows you to insert scores using  `1`, `2`, `3` and `0`. This is useful in game types like `99 Darts At X` where only a subset of inputs are required.
+Simplified input is also available when scoring with buttons
 [[/images/latest_changes/1.1.0/simplified_buttons.png|Simplified Buttons]]
 * [Wiki](https://github.com/kcapp/frontend/wiki/Scoring#simplified-input)
 
 ### Option to get shareable link to match
-[[/images/latest_changes/1.1.0/show_qr.png|Show QR Code]]
 `Options > Show QR` will display a QR Code which can be used to quickly open the given match input on another device. Useful when showing scores on a larger monitor, but scoring with another device
+[[/images/latest_changes/1.1.0/show_qr.png|Show QR Code]]
 
 ### Improved statistics page, including global statistics
-[[/images/latest_changes/1.1.0/new_statistics.gif|New Statistics]]
 Statistics page will now show statistics per game type, which can be filtered by each office. A new Global statistics page also exist for certain global statistics per office or for all offices
-
+[[/images/latest_changes/1.1.0/new_statistics.gif|New Statistics]]
 
 ### New statistics page for players
-
+Player page has a new statistics view now for each game type, showing the last games played, and a overview of all stats for the given player for a given game type
+[[/images/latest_changes/1.1.0/player_statistics.gif|Player Statistics]]
 
 ### Multiple QOL fixes, cleanup and minor improvements
 A lot of fixes and improvements to all part of the app
