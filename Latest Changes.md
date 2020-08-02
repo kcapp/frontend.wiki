@@ -9,6 +9,7 @@ _________________
 # v1.2.0
 ## General
 ### New Game Type: Tic-Tac-Toe
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
 [[/images/latest_changes/1.2.0/game_type_tic_tac_toe.png|Game Type Tic Tac Toe]]
 
 _________________
