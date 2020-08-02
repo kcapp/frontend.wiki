@@ -1,5 +1,6 @@
 # [kcapp][home]
 General
+- [Latest Changes][changes]
 - [Game Types & Modes][games]
 - [Scoring][scoring]
 
@@ -20,6 +21,7 @@ Other
 [accuracy]: https://github.com/kcapp/frontend/wiki/Accuracy
 [elo]: https://github.com/kcapp/frontend/wiki/Elo
 [games]: https://github.com/kcapp/frontend/wiki/Games
+[changes]: https://github.com/kcapp/frontend/wiki/Latest_Changes
 [scoring]: https://github.com/kcapp/frontend/wiki/Scoring
 
 [technical]: https://github.com/kcapp/frontend/wiki/Technical-Setup

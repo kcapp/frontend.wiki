@@ -1,9 +1,19 @@
-# v1.1.0
-
+## Changelogs
 Changelog for each component can be found here
 * [Frontend](https://github.com/kcapp/frontend/blob/develop/CHANGELOG.md)
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 
+_________________
+
+
+# v1.2.0
+## General
+### New Game Type: Tic-Tac-Toe
+[[/images/latest_changes/1.2.0/game_type_tic_tac_toe.png|Game Type Tic Tac Toe]]
+
+_________________
+
+# v1.1.0
 ## General
 
 ### New Game Types
@@ -47,3 +57,5 @@ All old code running via `pug` has been ported to `marko.js`
 ### Full Docker support for DB, API & Frontend
 * [Docker Hub Images](https://hub.docker.com/u/kcapp)
 * [Wiki](https://github.com/kcapp/frontend/wiki/Docker)
+
+_________________
