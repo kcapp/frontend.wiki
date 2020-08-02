@@ -16,6 +16,8 @@ There are multiple types of games which can be played
     * This is exactly the same as Around The World, except it adds another win condition. If a player is able to hit a `single`, `double` and `triple` of the current target number for a round, that player automatically wins the game, no matter the score of other players. More information can be found on [Wikipedia](https://en.wikipedia.org/wiki/Darts#Shanghai)
 * Around the Clock
     * Practice game where the goal is to hit each number from `1` to `20` and finally `Bull` in the fewest darts possible. Each player starts with `0 points` and get `1 point` for each target hit. Winner is the player who first hits `Bullseye`. Only singles count, except for bull where both single and double is valid. More information can be found on [Wikipedia](https://en.wikipedia.org/wiki/Darts#Round_the_Clock)
+* Tic-Tac-Toe
+    * This game will create a tic-tac-toe board, with numbers based on the starting score selected when starting the game. The goal of the game is to get three numbers in a row, vertically, horizontally or diagonally. Each player will alternate turns throwing three darts trying to hit the score required, finishing on a `double`. Game will end with either one player winning, or in a draw.
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner
