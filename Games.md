@@ -17,7 +17,28 @@ There are multiple types of games which can be played
 * Around the Clock
     * Practice game where the goal is to hit each number from `1` to `20` and finally `Bull` in the fewest darts possible. Each player starts with `0 points` and get `1 point` for each target hit. Winner is the player who first hits `Bullseye`. Only singles count, except for bull where both single and double is valid. More information can be found on [Wikipedia](https://en.wikipedia.org/wiki/Darts#Round_the_Clock)
 * Tic-Tac-Toe
-    * This game will create a tic-tac-toe board, with numbers based on the starting score selected when starting the game. The goal of the game is to get three numbers in a row, vertically, horizontally or diagonally. Each player will alternate turns throwing three darts trying to hit the score required, finishing on a `double`. Game will end with either one player winning, or in a draw.
+    * This game will create a tic-tac-toe board, with numbers based on the starting score selected when starting the game. The goal of the game is to get three numbers in a row, vertically, horizontally or diagonally. Each player will alternate turns throwing three darts trying to hit the score required. Game will end with either one player winning, or in a draw.
+    * When starting a game you can also specify the [Outshot](#Outshots) required to close a number
+* Bermuda Triangle
+    * This game consists of 13 rounds, each consisting of a specific target to hit. Players will score based on what they hit, but if no target is hit during a given round, their score will be cut in half. The rounds are as follows
+
+    |Round|Target|
+    |:---:|:----:|
+    |1|Any 12|
+    |2|Any 13|
+    |3|Any 14|
+    |4|Any Double|
+    |5|Any 15|
+    |6|Any 16|
+    |7|Any 17|
+    |8|Any Triple|
+    |9|Any 18|
+    |10|Any 19|
+    |11|Any 20|
+    |12|Any Bull (both score 25)
+    |13|Double Bull|
+* 420
+    * Practice game where players take turn throwing three darts moving around the dart board clockwise starting with `D1`. Players start with a score of `420`, and for each hit on a double that amount of points is subtracted from their score.
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner
@@ -30,3 +51,14 @@ There are multiple modes supported. Each mode determines how many games must be 
 | First to Win 4             | Bo7   |  -          | 4-0, 4-1, 4-2, 4-3, 3-4, 2-4, 1-4, 0,4 | No            |
 | Best of 2                  | Bo2   |  2          | 2-0, 1-1, 0-2                          | Yes           |
 | Best of 4                  | Bo4   |  2          | 3-0, 3-1, 2-2, 1-3, 0-3                | Yes           |
+
+
+## Outshots
+Certain game types allow different `outshots`to be selected when starting a game. This means to win a game or close certain numbers, a specific `multiplier` must be hit with the last dart
+
+|  Name      | Short | Description                           |
+|:----------:|:-----:|---------------------------------------|
+| Double Out | DO    | Must finish on a `Double`             |
+| Master Out | MO    | Must finish on a `Double` or `Triple` |
+| Any Out    | AO    | Can finish on any multiplier          |
+

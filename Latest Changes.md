@@ -12,6 +12,23 @@ _________________
 * [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
 [[/images/latest_changes/1.2.0/game_type_tic_tac_toe.png|Game Type Tic Tac Toe]]
 
+### New Game Type: Bermuda Triangle
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+
+### New Game Type: 420
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+
+### Statistics split by office
+Statistics now group by the office where the match was played, instead of the office a player belongs to. This is done to better support the concept of "global" offices, and players playing matches in multiple offices
+
+### Global offices
+Offices can now be marked as global to support a office where all players belong. Mainly done to support the concept of "Home Office", where each player plays from home instead of the normal venues
+
+## Fixes
+### Issue resetting score when changing game type
+### Correctly handle frontend requests to API based on origin URL
+### Various fixes and code improvements
+
 _________________
 
 # v1.1.0
