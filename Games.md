@@ -39,6 +39,8 @@ There are multiple types of games which can be played
     |13|Double Bull|
 * 420
     * Practice game where players take turn throwing three darts moving around the dart board clockwise starting with `D1`. Players start with a score of `420`, and for each hit on a double that amount of points is subtracted from their score.
+* Kill Bull
+    * Goal of this game is to take out the starting score with only the `bullseye` (`single` or `double`). But if during a single visit a player does not hit any bullseye, the score is reset back to the starting score.
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner

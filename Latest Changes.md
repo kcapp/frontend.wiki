@@ -5,6 +5,20 @@ Changelog for each component can be found here
 
 _________________
 
+# v1.3.0
+## General
+### New Game Type: Kill Bull
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+[[/images/latest_changes/1.3.0/game_type_kill_bull.png|Game Type Kill Bull]]
+
+## Fixed
+### Updated Dependencies
+Updated all of the frontend dependencies to their latest version
+
+### Database Migration DockerFile
+Fixed an issue where `MySQL`driver was not included with `goose`
+
+_________________
 
 # v1.2.0
 ## General
