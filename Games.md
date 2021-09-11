@@ -18,6 +18,7 @@ There are multiple types of games which can be played
     * Practice game where the goal is to hit each number from `1` to `20` and finally `Bull` in the fewest darts possible. Each player starts with `0 points` and get `1 point` for each target hit. Winner is the player who first hits `Bullseye`. Only singles count, except for bull where both single and double is valid. More information can be found on [Wikipedia](https://en.wikipedia.org/wiki/Darts#Round_the_Clock)
 * Tic-Tac-Toe
     * This game will create a tic-tac-toe board, with numbers based on the starting score selected when starting the game. The goal of the game is to get three numbers in a row, vertically, horizontally or diagonally. Each player will alternate turns throwing three darts trying to hit the score required. Game will end with either one player winning, or in a draw.
+    * If a given number is reached before throwing three darts, a player can chose to end their visit early, and close the given number
     * When starting a game you can also specify the [Outshot](#Outshots) required to close a number
 * Bermuda Triangle
     * This game consists of 13 rounds, each consisting of a specific target to hit. Players will score based on what they hit, but if no target is hit during a given round, their score will be cut in half. The rounds are as follows
@@ -38,9 +39,9 @@ There are multiple types of games which can be played
     |12|Any Bull (both score 25)
     |13|Double Bull|
 * 420
-    * Practice game where players take turn throwing three darts moving around the dart board clockwise starting with `D1`. Players start with a score of `420`, and for each hit on a double that amount of points is subtracted from their score.
+    * Practice game where players take turns throwing three darts moving around the dart board clockwise starting with `D1`. Players start with a score of `420`, and for each hit on a double that amount of points is subtracted from their score. Winner is the player with the lowest score after 3 attempts on each double, including Bull.
 * Kill Bull
-    * Goal of this game is to take out the starting score with only the `bullseye` (`single` or `double`). But if during a single visit a player does not hit any bullseye, the score is reset back to the starting score.
+    * Goal of this game is to take out the starting score with only the `bullseye` (`single` or `double`). If during a single visit a player does not hit any bullseye, the score is reset back to the starting score. Winner is first player to reach `0`
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner

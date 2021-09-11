@@ -25,7 +25,7 @@ Scoring is done by inserting the dart followed by `Enter`.  Once three darts are
 | Bull            | `2`, `5`, `ENTER`                                                 |
 | 20 - 5 - 1      | `2`, `0`, `ENTER`, `5`, `ENTER`, `1`, `ENTER`                     |
 | T20 - T20 - 20  | `2`, `0`, `-`, `ENTER`, `2`, `0`, `-`, `ENTER`, `2`, `0`, `ENTER` |
-| Bull, DBull, D7 | `2`, `5`, `ENTER`, `2`, `5`, `*`, `ENTER`, `7`, `+`, `+`, `ENTER` |
+| Bull, DBull, D7 | `2`, `5`, `ENTER`, `2`, `5`, `*`, `ENTER`, `7`, `+`, `ENTER` |
 
 ### Annotated NumPad
 [[/images/numpad_annotated.png|Annotated Numpad]]
@@ -58,13 +58,13 @@ Therefore the following inputs can be used for simplified scoring
 [[/images/numpad_99darts_annotated.png|Annotated 99 Darts At Numpad]]
 
 # Buttons
-It's also possible to use buttons for inserting scores. From the `Leg` page click `Options > Enable Button Input` to display the buttons. On a mobile device, this will be enabled by default.
+It's also possible to use buttons for inserting scores. From the `Leg` page click `Options > Enable Button Input` to display the buttons. On a mobile/tablet device, this will be enabled by default.
 
 ## Compact Mode
 From the options menu it's also possible to enable a `Compact Mode` which will make it easier to fit onto the screen when running on a smaller display, like a phone.
 
 ## Inputs
-Buttons are divided into three groups `singles`, `doubles`, and `triples`. There are also buttons for `Bull`, `Miss` and `Undo` last throw or visit. Certain game types also provide a simplified input, which only show the buttons required to score for that game
+Buttons are divided into three groups `singles`, `doubles`, and `triples`. There are also buttons for `Bull`, `Miss` and `Undo` last thrown or visit. Certain game types also provide a simplified input, which only show the buttons required to score for that game
 
 [[/images/buttons_input.png|Buttons Input]]
 
