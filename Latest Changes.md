@@ -3,20 +3,43 @@ Changelog for each component can be found here
 * [Frontend](https://github.com/kcapp/frontend/blob/develop/CHANGELOG.md)
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 
+
 _________________
 
-# v1.3.0
+# v2.0.0
 ## General
+### Custom In-game Announcer!
+Instead of using the Browser `Text-To-Speech` feature to read out scores and announcements, now most announcements will be done by proper announcements!
+For certain parts which are not pre-recorded (player names for example) text-to-speech will still be used.
+
 ### New Game Type: Kill Bull
 * [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
-[[/images/latest_changes/1.3.0/game_type_kill_bull.png|Game Type Kill Bull]]
+[[/images/latest_changes/2.0.0/game_type_kill_bull.png|Game Type Kill Bull]]
+
+### Support for Board Stream for each player
+A streaming URL can now be added for each player to show a `WebRTC` stream next to their score while playing. This is using [Obs.ninja](https://obs.ninja/) to handle the streaming
+
+### Elo Changelog
+New page for each player showing changes to their Elo throughout all matches played
+
+## Changed
+### Bull in 420
+Added `Bull` as a final double to the `420` game type
+
+### Updated Dependencies
+Updated all frontend dependencies to their latest version.
+Including [MarkoJS 5.15.5](https://markojs.com/docs/marko-5-upgrade/) and [Socket.io 4.2.0](https://socket.io/docs/v4/migrating-from-3-x-to-4-0/). This will require an update of all dependent projects like [enhancements](https://github.com/kcapp/enhancements), [bot](https://github.com/kcapp/bot), [announcer](https://github.com/kcapp/announcer), etc.
 
 ## Fixed
-### Updated Dependencies
-Updated all of the frontend dependencies to their latest version
+### Spectate page
+Added `Outshot Type` and `Tic-Tac-Toe` board to Spectate page
 
 ### Database Migration DockerFile
 Fixed an issue where `MySQL`driver was not included with `goose`
+
+### Announce correct leg on checkout
+### Issue causing new-leg announcements to be played twice
+### Various fixes and code improvements
 
 _________________
 
