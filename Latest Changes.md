@@ -2,11 +2,11 @@
 Changelog for each component can be found here
 * [Frontend](https://github.com/kcapp/frontend/blob/develop/CHANGELOG.md)
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
-
-
 _________________
 
 # v2.0.0
+Migrating from `v1 => v2` requires some manual steps. See [migration guide](https://github.com/kcapp/frontend/wiki/Migration-Guide) for details.
+
 ## General
 ### Custom In-game Announcer!
 Instead of using the Browser `Text-To-Speech` feature to read out scores and announcements, now most announcements will be done by proper announcements!
@@ -15,6 +15,11 @@ For certain parts which are not pre-recorded (player names for example) text-to-
 ### New Game Type: Kill Bull
 * [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
 [[/images/latest_changes/2.0.0/game_type_kill_bull.png|Game Type Kill Bull]]
+
+### New Game Type: Gotcha
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+[[/images/latest_changes/2.0.0/game_type_gotcha.png|Game Type Gotcha]]
+
 
 ### Support for Board Stream for each player
 A streaming URL can now be added for each player to show a `WebRTC` stream next to their score while playing. This is using [Obs.ninja](https://obs.ninja/) to handle the streaming

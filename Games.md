@@ -42,6 +42,9 @@ There are multiple types of games which can be played
     * Practice game where players take turns throwing three darts moving around the dart board clockwise starting with `D1`. Players start with a score of `420`, and for each hit on a double that amount of points is subtracted from their score. Winner is the player with the lowest score after 3 attempts on each double, including Bull.
 * Kill Bull
     * Goal of this game is to take out the starting score with only the `bullseye` (`single` or `double`). If during a single visit a player does not hit any bullseye, the score is reset back to the starting score. Winner is first player to reach `0`
+* Gotcha
+    * Best played with multiple players of around the same skill level
+    * Each player start at `0`, and throw three darts each, first to hit the given target score, single out. If during a visit a player gets to the same score as any other player, their score is reset back to `0`. Going above the target score will bust the player, as in `x01`
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner

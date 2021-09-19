@@ -9,6 +9,7 @@ Information
 - [Elo][elo]
 
 Technical Details
+- [Migration Guide][migration]
 - [Technical Setup][technical]
     - [Docker][docker]
     - [Development Quickstart][technical-quickstart]
@@ -26,5 +27,6 @@ Other
 
 [technical]: https://github.com/kcapp/frontend/wiki/Technical-Setup
 [technical-quickstart]: https://github.com/kcapp/frontend/wiki/Technical-Setup-Quickstart
+[migration]: https://github.com/kcapp/frontend/wiki/Migration-Guide
 [docker]: https://github.com/kcapp/frontend/wiki/Docker
 [smartboard]: https://github.com/kcapp/smartboard/wiki
