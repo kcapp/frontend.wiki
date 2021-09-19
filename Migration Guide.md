@@ -11,6 +11,7 @@ Upgrading from `1.x.x` to `2.x.x` requires some manual steps to get it working.
     * [sio-client](https://github.com/kcapp/kcapp-sio-client/releases/tag/v0.0.2)
     * [announcer](https://github.com/kcapp/announcer/releases/tag/v0.0.2)
     * [smartboard](https://github.com/kcapp/smartboard/releases/tag/v0.0.2)
+3. Apply latest [database migrations](https://github.com/kcapp/database/tree/v2.0.0#apply-new-migrations)
 
 ### Steps
 1. Pull latest changes
