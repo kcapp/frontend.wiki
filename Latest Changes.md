@@ -4,6 +4,43 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+# v2.1.0
+## General
+### New Game Type: Knockout
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+[[/images/latest_changes/2.1.0/game_type_knockout.png|Game Type Knockout]]
+
+### New Game Type: JDC Practice Routine
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+[[/images/latest_changes/2.1.0/game_type_jdc_practice.png|Game Type JDC Practice]]
+[[/images/latest_changes/2.1.0/game_type_jdc_practice_result.png|Game Type JDC Practice Result]]
+
+### New Game Mode: Best of 2 (Shootout)
+This is a new mode which will first play two games of the given game type, and if it ends with `1 - 1`, a third game is created of type `9 Dart Shootout` to determine the winner.
+
+### Statistics for `X01 Handicap`
+Separate statistics for players and all time for the `X01 Handicap` game type
+
+### Buttons to filter players by name on Controller
+When using a tablet controller to start matches, it now has buttons added to filter by the first name of players, to easier find the ones you are looking for
+
+### Fullscreen buttons only on Controller
+
+## Changed
+### Removed announcement of `0` score in `Cricket`
+### Handle draw for 9 Dart Shootout between two players
+Previous `9 Dart Shootout` matches would not correctly handle draw, and instead give the win to the first player. This update correctly supports draw in shootout, but only between two players.
+
+## Fixed
+### Toggle Camera button to remove stream when not available
+### Rendering bug when opening finished `Bermuda Triangle` matches
+### Bug which allowed setting triple `Bull`
+### Avoid forwaring on venue matches when already on the page
+### Disable warmup button after first press
+### `Continue match` from Controller if any match contained a bot
+### Score incorrectly shown as not reset in `Gotcha`
+_________________
+
 # v2.0.0
 Migrating from `v1 => v2` requires some manual steps. See [migration guide](https://github.com/kcapp/frontend/wiki/Migration-Guide) for details.
 
