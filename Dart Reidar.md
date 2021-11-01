@@ -1,4 +1,3 @@
-# Dart-Reidar
 Reidar started as an idea to build a better rig for playing darts, after some of the walls around the current dart boards were getting a bit damaged.
 
 ## The Pitch
