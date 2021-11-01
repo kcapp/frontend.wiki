@@ -16,29 +16,37 @@ Starting out we didn't know how much we would be able to accomplish in the allot
 * Should be portable, as we want to be able to "easily" move it to different locations
 
 Getting the intial build together was quite fast, and in a few hours we had created the initial structure
-[[/images/reidar/progress_1.jpg|Building Progress 1]]
+
+<img src="images/reidar/progress_1.jpg" alt="Building Progress 1" width="200px"/>
 
 At this point we figured we would have sufficient space and time to add in two monitors to the build, which would be perfect for running `kcapp`and playing games. `kcapp` had not been tested on dual monitors, but by zooming in it splits perfectly for an even number of players (improved support for odd number of players was [added later](https://github.com/kcapp/frontend/commit/a5c7a37f706db06b12da77eb362e52eedaee7234))
-[[/images/reidar/kcapp_split_screen.jpg|kcapp Split Screen]]
+
+<img src="images/reidar/kcapp_split_screen.jpg" alt="kcapp Split Screen" width="200px"/>
+
 
 Two holes were cut to fit 24-inch monitors below the board, and a horizontal support was added in the back for the monitors to sit on, as well as hold them in place.
-[[/images/reidar/progress_2.jpg|Bulding Progress 2]]
+
+<img src="images/reidar/progress_2.jpg" alt="Bulding Progress 2" width="200px"/>
 
 Since we knew that players of all skill levels would be playing on this setup, we went out and bought two pieces of 4mm thick Acrylic glass to put in front of each of the monitors. In hindsight this was a _very_ good decision, as 3 years later we had to replace both of the acrylic glass protectors with new ones. Although during "normal" play the risk for creating such damage is basically non-existent, some people get creative in their throwing...
 A bad decision was that we glued them in place, so when we replaced them we also switched to screws so replacing them in the future will be even easier.
-[[/images/reidar/glass_damage_1.jpg|Damaged Glass]]
-[[/images/reidar/glass_damage_2.jpg|Damaged Glass]]
+
+<img src="images/reidar/glass_damage_1.jpg" alt="Damaged Glass" width="200px"/>
+<img src="images/reidar/glass_damage_2.jpg" alt="Damaged Glass" width="115px"/>
 
 To add some color we covered the upper part of the stand with a black fabric, since we didn't want to deal with painting it. This also turned out to be a good decision, since darts hitting painted wood leaves marks and chips of the pain. The oche and bottom part was later painted, and it has been repainted multiple times to cover that up. While the fabric and upper part still look as good as new.
-[[/images/reidar/progress_3.jpg|Bulding Progress 3]]
+
+<img src="images/reidar/progress_3.jpg" alt="Bulding Progress 3" width="200px"/>
 
 After 24 hours the build was pretty much done, and all the initial goals we set out to meet were completed. With the "portable" part being solved by adding some small wheels on the back of it, but it required 2+ people to move.
-[[/images/reidar/progress_4.jpg|Bulding Progress 4]]
+
+<img src="images/reidar/progress_4.jpg" alt="Bulding Progress 4" width="200px"/>
 
 ## The First Result
 The final build after ~24 hours:
-[[/images/reidar/v1_front.jpg|V1 Build Front]]
-[[/images/reidar/v1_back.jpg|V1 Build Back]]
+
+<img src="images/reidar/v1_front.jpg" alt="V1 Build Front" width="200px"/>
+<img src="images/reidar/v1_back.jpg" alt="V1 Build Back" width="200px"/>
 
 ## The Improvements
 After using the setup for a while, we realized there was still a lot of potential to improve what we had created, and some time was spent to add new features.
@@ -47,9 +55,10 @@ A light ring was built and mounted around the board. It has bright white LEDs po
 
 ## The Second Version
 Freshly painted and all lights mounted
-[[/images/reidar/v2_front.jpg|V2 Build Front]]
-[[/images/reidar/v2_back.jpg|V2 Build Back]]
-[[/images/reidar/v2_board.jpg|V2 Board Closeup]]
+
+<img src="images/reidar/v2_front.jpg" alt="V2 Build Front" width="150px"/>
+<img src="images/reidar/v2_back.jpg" alt="V2 Build Back" width="150px"/>
+<img src="images/reidar/v2_board.jpg" alt="V2 Board Closeup" width="150px"/>
 
 ## The Third Version
 After playing _a lot_ of matches, even more ideas came up for improvements and new features.
@@ -57,7 +66,8 @@ After playing _a lot_ of matches, even more ideas came up for improvements and n
 One thing we had discovered during tournament play, was that mounting a microphone behind the board to get a better "thump" when throwing added a lot of value. A [Behringer Xenyx Q502USB](https://www.amazon.de/dp/B008O516JW) sound mixer was purchased, together with a [Shure SM57](https://www.amazon.de/dp/B0000AQRST) microphone mounted on the back. This also gave us an `aux` input for music, and better options for mixing sound.
 
 We also needed to re-wire the LED lights, and in the process, a bigger box was mounted on the back to contain the Raspberry Pi, LED strip power bricks and the LED controllers.
-[[/images/reidar/brain_mounted.jpg|Dart Reidar Brain]]
+
+<img src="images/reidar/brain_mounted.jpg" alt="Dart Reidar Brain" width="300px"/>
 
 ---
 ## Parts
@@ -93,4 +103,4 @@ We also needed to re-wire the LED lights, and in the process, a bigger box was m
 * [Unicorn Smartboard](https://www.unicornsmartboard.com/smartboard.html)
 * Wireless Logitech Keyboard
 
-[[/images/reidar/reidar_logo.jpg|Dart Reidar Logo]]
+<img src="images/reidar/reidar_logo.jpg" alt="Dart Reidar Logo" width="500px"/>
