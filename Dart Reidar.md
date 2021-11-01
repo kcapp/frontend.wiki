@@ -67,7 +67,7 @@ One thing we had discovered during tournament play, was that mounting a micropho
 
 We also needed to re-wire the LED lights, and in the process, a bigger box was mounted on the back to contain the Raspberry Pi, LED strip power bricks and the LED controllers.
 
-<img src="images/reidar/brain_mounted.jpg" alt="Dart Reidar Brain" width="300px"/>
+<img src="images/reidar/brain_mounted.JPG" alt="Dart Reidar Brain" width="300px"/>
 
 ---
 ## Parts
