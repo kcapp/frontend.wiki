@@ -4,6 +4,33 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+# v2.2.0
+## General
+### Support for player `Smartcards`
+Players can now configured a `Smartcard` `UID` from the edit page. This can be manually entered, or by using a `NFC Reader` and scanning a card/NFC tag.Scanning cards on the home page will add the player to the match. For additional details see [kcapp/nfc](https://github.com/kcapp/nfc)
+
+### Spectate page for a venue
+New page `/venues/<id>/spectate` which allows you to spectate all matches being played at a given venue, forwarding from one to the next when previous one finishes
+
+### New button to go to the next match in a tournament
+### Additional custom voice announcments
+
+## Changed
+### Support for other game types in `OBS` view
+### Don't show `Rematch` on tournament matches
+### Improvements to Screensaver
+
+## Fixed
+### Correctly update `Tic-Tac-Toe` board
+### Correctly handle undo in `OBS` view
+
+#### Changed
+- Support for other games types in OBS view
+- Filter out "placeholder"-players on tournament overview page
+- Correctly handle empty string vocal names
+
+_________________
+
 # v2.1.0
 ## General
 ### New Game Type: Knockout
@@ -76,7 +103,7 @@ Including [MarkoJS 5.15.5](https://markojs.com/docs/marko-5-upgrade/) and [Socke
 ### Spectate page
 Added `Outshot Type` and `Tic-Tac-Toe` board to Spectate page
 
-### Database Migration DockerFile
+### Database Migration Dockerfile
 Fixed an issue where `MySQL`driver was not included with `goose`
 
 ### Announce correct leg on checkout
