@@ -4,6 +4,17 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+# v2.3.0
+## General
+### Match Presets!
+[[/images/latest_changes/2.3.0/match_presets.png|Match Presets]]
+Presets can now be configured for popular setups of game types, modes and starting scores, to quickly start matches.
+
+### Easier switching of players
+Order of players can now more easily be changed using on the keyboard by pressing `Tab` before any darts are thrown. For two players it will automatically swap them, and for >2 the order dialog will be shown
+
+
+
 # v2.2.0
 ## General
 ### Support for player `Smartcards`
@@ -29,7 +40,6 @@ New page `/venues/<id>/spectate` which allows you to spectate all matches being 
 - Filter out "placeholder"-players on tournament overview page
 - Correctly handle empty string vocal names
 
-_________________
 
 # v2.1.0
 ## General

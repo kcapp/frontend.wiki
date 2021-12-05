@@ -34,7 +34,7 @@ A bad decision was that we glued them in place, so when we replaced them we also
 <img src="images/reidar/glass_damage_1.jpg" alt="Damaged Glass" width="200px"/>
 <img src="images/reidar/glass_damage_2.jpg" alt="Damaged Glass" width="115px"/>
 
-To add some color we covered the upper part of the stand with a black fabric, since we didn't want to deal with painting it. This also turned out to be a good decision, since darts hitting painted wood leaves marks and chips of the pain. The oche and bottom part was later painted, and it has been repainted multiple times to cover that up. While the fabric and upper part still look as good as new.
+To add some color we covered the upper part of the stand with a black fabric, since we didn't want to deal with painting it. This also turned out to be a good decision, since darts hitting painted wood leaves marks and chips the paint. The oche and bottom part was later painted, and it has been repainted multiple times to cover that up. While the fabric and upper part still look as good as new.
 
 <img src="images/reidar/progress_3.jpg" alt="Bulding Progress 3" width="200px"/>
 
@@ -51,7 +51,7 @@ The final build after ~24 hours:
 ## The Improvements
 After using the setup for a while, we realized there was still a lot of potential to improve what we had created, and some time was spent to add new features.
 
-A light ring was built and mounted around the board. It has bright white LEDs pointing onto the board, as well as a ring of colored LEDs. Two more colored LED strips were also added along the bottom, and under the oche towards the floor. To control it all a [Raspberry Pi](http://raspberrypi.com) was added and [kcapp-color-switcher](https://github.com/kcapp/enhancements/tree/master/color-switcher) library was created to switch the color based on what each player configured in `kcapp`, as well as blinking the lights on checkouts.
+A light ring was built and mounted around the board. It has bright white LEDs pointing onto the board, as well as a ring of colored LEDs. Two more colored LED strips were also added along the bottom, and under the oche towards the floor. To control it all a [Raspberry Pi](http://raspberrypi.com) was added and [kcapp-color-switcher](https://github.com/kcapp/colors) library was created to switch the color based on what each player configured in `kcapp`, as well as blinking the lights on checkouts.
 
 ## The Second Version
 Freshly painted and all lights mounted
@@ -72,27 +72,27 @@ We also needed to re-wire the LED lights, and in the process, a bigger box was m
 ---
 ## Parts
 ### General
-* Dell Computer
-* 2x 24" Dell Monitors
-    * 1x HDMi
-    * 1x Display Port
-* 4mm Thick Acrylic glass
+* [Dell OptiPlex 3040 Micro Computer](https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/ecemea-optiplex-3040-technical-spec-sheet.pdf)
+* 2x [Dell G2410t 24" Monitors](https://www1.la.dell.com/pr/en/corp/peripherals/monitor-dell-g2410/pd.aspx?refid=monitor-dell-g2410&s=corp)
+    * 1x connected via HDMi
+    * 1x connected via Display Port
+* `4mm` Acrylic glass
 * [Raspberry Pi 3B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
 
 ### Network
 * [MirkoTik RB2011iL-IN](https://mikrotik.com/product/RB2011iL-IN)
 
 ### Lights
-* 12v LED White Lightstrip
-* 12v LED Colored Lightstrip
-* 24v LED Colored Lightstrip
+* `12v` White LED Lightstrip
+* `12v` Colored LED Lightstrip
+* `24v` Colored LED Lightstrip
 * 3x [IRLZ34N](https://www.amazon.de/dp/B01FUSPK74)
 * 4x Generic Light switches
 
 ### Sound
 * [Shure SM57](https://www.amazon.de/dp/B0000AQRST)
 * [Behringer Xenyx Q502USB](https://www.amazon.de/dp/B008O516JW)
-* Generic 2.1 Sound System
+* Sony SRS-D9 2.1 Sound System
 
 ### Tablet
 * [Nexus 10 Tablet](https://en.wikipedia.org/wiki/Nexus_10)
@@ -101,6 +101,7 @@ We also needed to re-wire the LED lights, and in the process, a bigger box was m
 ### Input
 * [Wireless Numeric Keypad](https://www.amazon.de/dp/B00KYPJAMK)
 * [Unicorn Smartboard](https://www.unicornsmartboard.com/smartboard.html)
-* Wireless Logitech Keyboard
+* [Logitech K400 Plus Wireless Touch Keyboard](https://www.logitech.com/en-us/products/keyboards/k400-plus-touchpad-keyboard.920-007119.html)
+* [ACR122U NFC Reader](https://www.acs.com.hk/en/products/3/acr122u-usb-nfc-reader/)
 
 <img src="images/reidar/reidar_logo.jpg" alt="Dart Reidar Logo" width="500px"/>
