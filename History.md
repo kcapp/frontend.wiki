@@ -13,10 +13,10 @@ Since 2015 a lot has happend, and `kcapp`has evolved from keeping track of cakes
 The original database, which has been around since early 2017 now has over `8000` matches played, `200+` users and over `15 000 000` points scored
 
 ## Extensions
-[<img src="images/logo/kcapp_plus_bot.png" alt="kcapp bot"/>](https://github.com/kcapp/bot
-[<img src="images/logo/kcapp_plus_led.png" alt="kcapp colors"/>](https://github.com/kcapp/colors
-[<img src="images/logo/kcapp_plus_nfc.png" alt="kcapp nfc"/>](https://github.com/kcapp/nfc
-[<img src="images/logo/kcapp_plus_slack.png" alt="kcapp slack"/>](https://github.com/kcapp/bot
-[<img src="images/logo/kcapp_plus_smartboard.png" alt="kcapp smartboard"/>](https://github.com/kcapp/smartboard
-[<img src="images/logo/kcapp_plus_socketio.png" alt="kcapp socketio"/>](https://github.com/kcapp/socketio
-[<img src="images/logo/kcapp_plus_systemd.png" alt="kcapp systemd"/>](https://github.com/kcapp/services
+[<img src="images/logo/kcapp_plus_bot.png" alt="kcapp bot"/>](https://github.com/kcapp/bot)
+[<img src="images/logo/kcapp_plus_led.png" alt="kcapp colors"/>](https://github.com/kcapp/colors)
+[<img src="images/logo/kcapp_plus_nfc.png" alt="kcapp nfc"/>](https://github.com/kcapp/nfc)
+[<img src="images/logo/kcapp_plus_slack.png" alt="kcapp slack"/>](https://github.com/kcapp/bot)
+[<img src="images/logo/kcapp_plus_smartboard.png" alt="kcapp smartboard"/>](https://github.com/kcapp/)smartboard)
+[<img src="images/logo/kcapp_plus_socketio.png" alt="kcapp socketio"/>](https://github.com/kcapp/socketio)
+[<img src="images/logo/kcapp_plus_systemd.png" alt="kcapp systemd"/>](https://github.com/kcapp/services)
