@@ -17,6 +17,6 @@ The original database, which has been around since early 2017 now has over `8000
 [<img src="images/logo/kcapp_plus_led.png" alt="kcapp colors"/>](https://github.com/kcapp/colors)
 [<img src="images/logo/kcapp_plus_nfc.png" alt="kcapp nfc"/>](https://github.com/kcapp/nfc)
 [<img src="images/logo/kcapp_plus_slack.png" alt="kcapp slack"/>](https://github.com/kcapp/bot)
-[<img src="images/logo/kcapp_plus_smartboard.png" alt="kcapp smartboard"/>](https://github.com/kcapp/)smartboard)
+[<img src="images/logo/kcapp_plus_smartboard.png" alt="kcapp smartboard"/>](https://github.com/kcapp/smartboard)
 [<img src="images/logo/kcapp_plus_socketio.png" alt="kcapp socketio"/>](https://github.com/kcapp/socketio)
 [<img src="images/logo/kcapp_plus_systemd.png" alt="kcapp systemd"/>](https://github.com/kcapp/services)
