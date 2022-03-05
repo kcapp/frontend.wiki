@@ -13,6 +13,16 @@ Presets can now be configured for popular setups of game types, modes and starti
 ### Easier switching of players
 Order of players can now more easily be changed using on the keyboard by pressing `Tab` before any darts are thrown. For two players it will automatically swap them, and for >2 the order dialog will be shown
 
+### New Simplified button
+[[/images/latest_changes/2.3.0/simplified_buttons.gif|Simplified Buttons]]
+An alternative simplified button layout for easier scoring on mobile devices
+
+### Allow closing modals with Backspace button for easier navigation
+### Show current shirt color for each player during JDC Practice
+
+## Changed
+### Only show Elo for players with >5 tournament matches played
+### Additional voice announcements for scores JDC Practice
 
 
 # v2.2.0
