@@ -4,6 +4,24 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+# v2.4.0
+## General
+### New Game Type: Scam
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+[[/images/latest_changes/2.4.0/game_type_scam.png|Game Type Scam]]
+
+### Additional Tournament statistics
+[[/images/latest_changes/2.4.0/tournament_statistics.png|Tournament Statistics]]
+
+### Voice announcements for Cricket
+Cricket will now announce `marks` hit as well as points scored
+
+## Changed
+### Set correct venue when warmup starts
+### More vocal announcements
+### Show JDC Shirt on Spectate page
+### Lots of minor bugfixes and improvements
+
 # v2.3.0
 ## General
 ### Match Presets!

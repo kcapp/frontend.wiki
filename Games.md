@@ -87,7 +87,12 @@ There are multiple types of games which can be played
     |600  - 699|Blue|
     |700  - 849|Red|
     |850+|Black|
-
+* Scam
+    * First player will be `Stopper` and others `Scorer`
+    * `Stopper` needs to hit all singles `1` to `20`
+    * `Scorer` will score points for any number not closed by `Stopper`
+    * Once all numbers are closed by `Stopper`, the roles change
+    * Winner is the player with the most points after all rounds
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner
