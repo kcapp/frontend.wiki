@@ -4,6 +4,60 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+# v2.7.0
+## General
+### Player Badges
+[[/images/latest_changes/2.7.0/player_badges.png|Player Badges]]
+A feature that has been planned for a long time is finally here!
+
+Players can now earn badges for various achievements they accomplish when playing darts. Anything from hitting high scores, playing in tournaments and supporting kcapp. 
+
+Thanks to [Chmieloo](https://github.com/Chmieloo) for help creating the initial badge template!
+
+### Player "Explore"-tab
+[[/images/latest_changes/2.7.0/player_explore.png|Player Explore]]
+On Player statistics page there is now a new tab "Explore" which allows you to explore a lot of data related to throws done. You can select a first, and optional second, dart and it will show you what is the most common following darts thrown after that.
+
+### Support for Tournament Presets and Generation
+Generation of simple tournaments is now possible, making it easier to quickly create a tournaments. It supports a single group stage with upto two groups, and then single elimination knockout second stage, automatically created from the results of the group stage.
+
+### Automatically start next leg without reload
+### Support for `Any` and `Master` out for x01
+### Simplified input for x01 legs
+
+
+# v2.6.0
+## General
+### More Bot difficulties to chose from
+Beginner players might face a hard time against the "Easy" bot, so "First Time" and "Very Easy" bots were added. At the same time, more experienced players might easily beat "Medium" but have issues against "Hard" so "Challening" was added
+
+## Changed
+### Switched `Invalid Score` to simple notification
+[[/images/latest_changes/2.6.0/invalid_value.png|Invalid Value]]
+No more annoying popup needing to be clicked away. Invalid values will now just be a notification appearing in the bottom right
+
+### Better handling for bluetooth keyboards on Android
+
+# v2.5.0
+## General
+### Options to disable subtraction of score per dart and checkout guide
+[[/images/latest_changes/2.5.0/player_option.png|Player Option]]
+By default each dart entered is subtracted from a players score. This can now be configured per player, and can be disabled to only show the score after all three darts have been thrown.
+
+There is also an option to disable the "Checkout Guide"
+
+### Support for mulitple legs in Practice matches
+Bots now support playing multiple legs, so now you can practice multiple legs against bots
+
+### Allow undoing of visits when playing against kcapp-bot
+
+## Changed
+### Improved checkout suggestions for x01
+
+## Fixed
+### Issue with Mock-Player Bots (Contributed by [@iluni](https://github.com/lluni))
+### Issue where bots would get stuck in infinite loop
+
 # v2.4.0
 ## General
 ### New Game Type: Scam
