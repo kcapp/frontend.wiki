@@ -1,7 +1,7 @@
 There are multipler ways to input scores, either via [Keyboard](#keyboard), [Buttons](#buttons) or [Smartboard](#smartboard)
 
 # Keyboard
-The easiest way to score with a keyboard is to use a Bluetooth Numpad, but a regular keyboard with (or without) NumPad can also be used.
+The easiest way to score with a keyboard is to use a Wireless Numpad (like the [LogiLink ID0120](https://www.amazon.de/dp/B00KYPJAMK)), but a regular keyboard with (or without) Numpad can also be used.
 
 ## How to Score
 Scoring is done by inserting the dart followed by `Enter`.  Once three darts are inserted hitting `Enter` again will submit the visit
@@ -16,6 +16,7 @@ Scoring is done by inserting the dart followed by `Enter`.  Once three darts are
 * `Enter` = Submit
 * `1-9` = Number 1 - 9
 * `0` = Miss or 0
+* `55<Enter>`= Auto score checkout
 
 
 ### Examples
@@ -27,7 +28,7 @@ Scoring is done by inserting the dart followed by `Enter`.  Once three darts are
 | T20 - T20 - 20  | `2`, `0`, `-`, `ENTER`, `2`, `0`, `-`, `ENTER`, `2`, `0`, `ENTER` |
 | Bull, DBull, D7 | `2`, `5`, `ENTER`, `2`, `5`, `*`, `ENTER`, `7`, `+`, `ENTER` |
 
-### Annotated NumPad
+### Annotated Numpad
 [[/images/numpad_annotated.png|Annotated Numpad]]
 
 ## Simplified Input
@@ -60,11 +61,14 @@ Therefore the following inputs can be used for simplified scoring
 # Buttons
 It's also possible to use buttons for inserting scores. From the `Leg` page click `Options > Enable Button Input` to display the buttons. On a mobile/tablet device, this will be enabled by default.
 
-## Compact Mode
-From the options menu it's also possible to enable a `Compact Mode` which will make it easier to fit onto the screen when running on a smaller display, like a phone.
+## Layout
+From the options menu it's also possible to change the layout of the buttons, as some devices will be easier to use with the different layouts, or some players might prefer one over another
+[[/images/button_config.png|Button Layout]]
 
-## Inputs
+### Wide Layout
 Buttons are divided into three groups `singles`, `doubles`, and `triples`. There are also buttons for `Bull`, `Miss` and `Undo` last thrown or visit. Certain game types also provide a simplified input, which only show the buttons required to score for that game
+
+On most buttons you can also hold a given button to quickly add the same dart three times.
 
 [[/images/buttons_input.png|Buttons Input]]
 
