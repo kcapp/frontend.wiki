@@ -4,6 +4,81 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+# v2.9.0
+## General
+### New Leaderboard Page
+[[/images/latest_changes/2.9.0/leaderboard_page.png|Leaderboard Page]]
+A brand new **Leaderboard** page has been introduced, allowing for a clearer and more engaging way to track rankings and top performers.
+This is using the players last X (50 by default) legs as a metric, and only shows players who have played in the last Y weeks (2 by default). The defaults can be adjusted by changing the `leaderboard_active_period_weeks` and `leaderboard_last_legs_count` values in `match_default` in the 
+
+### Kingslayer Badge
+[[/images/latest_changes/2.9.0/kingslayer_badge.png|Kingslayer Badge]]
+With the new leaderboard there is also a new sought after badge, `Kingslayer`! You can challenge the current king in any location to a match, and if you beat them and have a higher average, you will earn this badge. It's also not limited to one, so you can slay as many kings as possible!
+
+**Note**: Make sure to select the new `Kingslayer Challenge` mode when playing to earn the badge.
+
+### Inactive players can now be added via ID
+Players come and players go, but sometimes players also return. Have you ever wanted to play a match against a inactive player? Well now it's much easier!
+
+When starting a match, it's now possible to also enter the ID of a inactive player and add them to the match
+
+### Tournament: "Seasons" and "Tournaments"
+[[/images/latest_changes/2.9.0/create_tournament.png|Create Tournament]]
+A long requested feature ([#104](https://github.com/kcapp/frontend/issues/104)) has been "mini-tournaments", which are now fully supported. 
+
+To still be compatible with the longer tournaments, you can now either have a "Season" (long running) or "Tournament" (short) intended to be for those quick one offs.
+
+### Tournament: Statistics Enhancements
+[[/images/latest_changes/2.9.0/tournament_standings.png|Tournament Standings]]
+Tournament standings have also gotten a upgrade. It will now on the bottom for each group show a summary of the group performance, easily allowing you to compare your statistics to the avg. of the group, and more easily compare groups against eachother.
+
+There is also a new toggle of `Per Leg` / `Total` to see `60+`, `100+`, `140+`, `180s` on a per leg or total thrown basis, which also makes it easier to compare than the old total.
+
+On statistics page you can now also chose beetween seeing only the unique best performances per player, or overall top performances.
+
+### Remote Start Matches
+In certain setups with setups that are not easy to navigate with a mouse, it's now possible to remote start matches on a given venue without having to physically interact with it. Enable the feature on each venue/board and get to throwing!
+
+### Totals view added per group in the Tournament Overview
+
+### Voice announcements on the Spectate page now persist after reloads
+
+## Changed
+### Developer Badge Upgrade: Now includes the Git commit of each developer for better tracking.
+### Fixed a bug where matches weren’t correctly forwarded back to the main screen.
+
+# v2.8.0
+## General
+### New `170` Game Type
+* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
+[[/images/latest_changes/2.8.0/170.png|170]]
+A new and exciting game type has been added to the roster: `170`. This game type challenges players to take out 170 in 9 or fewer darts. When starting it's possible to select both a max number of rounds, and how many points one needs to win.
+
+### Badges Page and More Badges!
+[[/images/latest_changes/2.8.0/badges.png|Badges Page]]
+Badges have become an even bigger part of kcapp! A new **Badges** page provides a full overview of all available badges and shows how many players have unlocked them. Plus, many **new badges** have been added to keep players engaged and motivated.
+
+### Tournament: Predictor, Generation, and DPL Metric
+[[/images/latest_changes/2.8.0/tournament_predictor.png|Tournament Predictor]]
+Tournaments received a **major upgrade**:
+- A new **Tournament Predictor** helps analyze potential outcomes.
+- **Tournament generation** is now possible directly from the frontend, streamlining the setup process.
+- The **Darts Per Leg (`DPL`) metric** is now displayed in the tournament overview, providing deeper performance insights.
+
+### Enhanced Personalization and Control
+Several new customization options have been added:
+- Adjustable settings for **"Announcement Volume"**, **"Auto Busting"**, and **"Auto Leg Finish"** can now be controlled directly from the frontend.
+- **Match presets** now allow for pre-configuring **default options**, making game setup faster and more efficient.
+
+### Quick Checkout Scoring: Pressing `55` on the numpad scores a user checkout
+### Hold-to-Triple Scoring: Holding down score buttons automatically inputs the same dart three times
+### Max Rounds Support: `x01` games now support a maximum round limit, allowing for timed or throw-limited matches
+
+## Changed
+### Cleaner UI**: `Rematch` and `Undo Leg Finish` are now hidden on old legs
+### Improved Badge Visibility: Display darts thrown for certain badges
+### Standardized Scoring: `Around the World` and `Shanghai` now count multipliers as points instead of raw values
+
 # v2.7.0
 ## General
 ### Player Badges
