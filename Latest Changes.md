@@ -9,10 +9,12 @@ _________________
 ### New Leaderboard Page
 [[/images/latest_changes/2.9.0/leaderboard_page.png|Leaderboard Page]]
 A brand new **Leaderboard** page has been introduced, allowing for a clearer and more engaging way to track rankings and top performers.
+
 This is using the players last X (50 by default) legs as a metric, and only shows players who have played in the last Y weeks (2 by default). The defaults can be adjusted by changing the `leaderboard_active_period_weeks` and `leaderboard_last_legs_count` values in `match_default` in the 
 
 ### Kingslayer Badge
 [[/images/latest_changes/2.9.0/kingslayer_badge.png|Kingslayer Badge]]
+
 With the new leaderboard there is also a new sought after badge, `Kingslayer`! You can challenge the current king in any location to a match, and if you beat them and have a higher average, you will earn this badge. It's also not limited to one, so you can slay as many kings as possible!
 
 **Note**: Make sure to select the new `Kingslayer Challenge` mode when playing to earn the badge.
