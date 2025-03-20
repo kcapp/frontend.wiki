@@ -4,7 +4,6 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
-<<<<<<< HEAD
 # v2.9.0
 ## General
 ### New Leaderboard Page
