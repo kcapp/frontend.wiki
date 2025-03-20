@@ -93,21 +93,30 @@ There are multiple types of games which can be played
     * `Scorer` will score points for any number not closed by `Stopper`
     * Once all numbers are closed by `Stopper`, the roles change
     * Winner is the player with the most points after all rounds
+* 170
+    * Each player has 9 darts to checkout a score of `170`, which gives 1 point
+    * When starting you can select how many points are required for a given player to win
+    * `Max Rounds` can also be selected, which will finish the leg if a given round is reached without any player reaching the required points
 
 ## Modes
 There are multiple modes supported. Each mode determines how many games must be played to determine a winner
 
-|            Name            | Short   | Max Players | Possible Outcomes                      | Draw Possible |
-|:--------------------------:|---------|-------------|----------------------------------------|---------------|
-| Single Game                | Bo1     |  -          | 1-0, 0-1                               | No            |
-| First to Win 2             | Bo3     |  -          | 2-0, 2-1, 1-2, 0-2                     | No            |
-| First to Win 3             | Bo5     |  -          | 3-0, 3-1, 3-2, 2 -3, 1-3, 0-3          | No            |
-| First to Win 4             | Bo7     |  -          | 4-0, 4-1, 4-2, 4-3, 3-4, 2-4, 1-4, 0,4 | No            |
-| Best of 2                  | Bo2     |  2          | 2-0, 1-1, 0-2                          | Yes           |
-| Best of 2 (Shootout)       | Bo2-NDS |  2          | 2-0, 2-1, 1-2, 0-2                     | No            |
-| Best of 4                  | Bo4     |  2          | 3-0, 3-1, 2-2, 1-3, 0-3                | Yes           |
-
-
+|            Name            | Short   | Max Players | Possible Outcomes                                                              | Draw Possible |
+|:--------------------------:|---------|-------------|--------------------------------------------------------------------------------|---------------|
+| Single Game                | Bo1     |  -          | 1-0, 0-1                                                                       | No            |
+| First to Win 2             | Bo3     |  -          | 2-0, 2-1, 1-2, 0-2                                                             | No            |
+| First to Win 3             | Bo5     |  -          | 3-0, 3-1, 3-2, 2 -3, 1-3, 0-3                                                  | No            |
+| First to Win 4             | Bo7     |  -          | 4-0, 4-1, 4-2, 4-3, 3-4, 2-4, 1-4, 0,4                                         | No            |
+| First to Win 5             | Bo9     |  -          | 5-0, 5-1, 5-2, 5-3, 5-4, 4-5, 3-5, 2-5, 1-5, 0-5                               | No            |
+| First to Win 6             | Bo11    |  -          | 6-0, 6-1, 6-2, 6-3, 6-4, 6-5, 5-6, 4-6, 3-6, 2-6, 1-6, 0-6                     | No            |
+| First to Win 7             | Bo13    |  -          | 7-0, 7-1, 7-2, 7-3, 7-4, 7-5, 7-6, 6-7, 5-7, 4-7, 3-7, 2-7, 1-7, 0-7           | No            |
+| First to Win 8             | Bo15    |  -          | 8-0, 8-1, 8-2, 8-3, 8-4, 8-5, 8-6, 8-7, 7-8, 6-8, 5-8, 4-8, 3-8, 2-8, 1-8, 0-8 | No            |
+| First to Win 4             | Bo7     |  -          | 4-0, 4-1, 4-2, 4-3, 3-4, 2-4, 1-4, 0,4                                         | No            |
+| Best of 2                  | Bo2     |  2          | 2-0, 1-1, 0-2                                                                  | Yes           |
+| Best of 2 (Shootout)       | Bo2-NDS |  2          | 2-0, 2-1, 1-2, 0-2                                                             | No            |
+| Best of 4                  | Bo4     |  2          | 3-0, 3-1, 2-2, 1-3, 0-3                                                        | Yes           |
+| Best of 4 (Shootout)       | Bo4-NDS |  2          | 4-0, 4-1, 4-2, 4-3, 3-4, 2-4, 1-4, 0,4                                         | No            |
+| Best of 6                  | Bo6     |  2          | 5-0, 5-1, 5-2, 5-3, 5-4, 4-5, 3-5, 2-5, 1-5, 0-5                               | Yes           |
 ## Outshots
 Certain game types allow different `outshots`to be selected when starting a game. This means to win a game or close certain numbers, a specific `multiplier` must be hit with the last dart
 

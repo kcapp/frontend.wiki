@@ -4,6 +4,7 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+<<<<<<< HEAD
 # v2.9.0
 ## General
 ### New Leaderboard Page
@@ -50,34 +51,38 @@ In certain setups with setups that are not easy to navigate with a mouse, it's n
 # v2.8.0
 ## General
 ### New `170` Game Type
-* [Wiki](https://github.com/kcapp/frontend/wiki/Games#types)
-[[/images/latest_changes/2.8.0/170.png|170]]
-A new and exciting game type has been added to the roster: `170`. This game type challenges players to take out 170 in 9 or fewer darts. When starting it's possible to select both a max number of rounds, and how many points one needs to win.
+A new game type has been added: `170`. This game type challenges you to take out a score of 170 with 9 or fewer darts.
 
 ### Badges Page and More Badges!
-[[/images/latest_changes/2.8.0/badges.png|Badges Page]]
-Badges have become an even bigger part of kcapp! A new **Badges** page provides a full overview of all available badges and shows how many players have unlocked them. Plus, many **new badges** have been added to keep players engaged and motivated.
+[[/images/latest_changes/2.8.0/badges_page.png|Badges Page]]
+Badges have become another fun way to track your progress in kcapp. There’s now a dedicated "Badges" page, giving you a complete overview of all badges and showing how many players have unlocked each. Combined with a lot of new badges to earn, this makes tracking achievements more enjoyable and competitive than ever!
 
-### Tournament: Predictor, Generation, and DPL Metric
-[[/images/latest_changes/2.8.0/tournament_predictor.png|Tournament Predictor]]
-Tournaments received a **major upgrade**:
-- A new **Tournament Predictor** helps analyze potential outcomes.
-- **Tournament generation** is now possible directly from the frontend, streamlining the setup process.
-- The **Darts Per Leg (`DPL`) metric** is now displayed in the tournament overview, providing deeper performance insights.
+### Tournament Enhancements: Predictor, Generation and DPL Metric
+[[/images/latest_changes/2.8.0/tournament_improvements.png|Tournament Improvements]]
+Tournaments get a major upgrade this version. A new Tournament Predictor helps you gauge outcomes and make strategic decisions. On top of that, you can now generate tournaments directly from the frontend, streamlining the entire setup process. Also, a new "Darts Per Leg" (`DPL`) metric is introduced, giving a more insightful measure of performance across each tournament.
 
-### Enhanced Personalization and Control
-Several new customization options have been added:
-- Adjustable settings for **"Announcement Volume"**, **"Auto Busting"**, and **"Auto Leg Finish"** can now be controlled directly from the frontend.
-- **Match presets** now allow for pre-configuring **default options**, making game setup faster and more efficient.
+### Personalization and Control
+[[/images/latest_changes/2.8.0/tts_voice_selection.png|TTS Voice Selection]]
+Fine-tune your playing environment with new options:
+- Configure which Text-to-Speech (TTS) voice to use per venue.
+- Adjust volume and toggle features like "Auto Busting" and "Auto Leg Finish" right from the frontend.
+- Set default options for starting matches, enabling quicker setups.
 
-### Quick Checkout Scoring: Pressing `55` on the numpad scores a user checkout
-### Hold-to-Triple Scoring: Holding down score buttons automatically inputs the same dart three times
-### Max Rounds Support: `x01` games now support a maximum round limit, allowing for timed or throw-limited matches
+### Other Highlights
+- Convenient scoring for checkouts: press `55<Enter>` on the numpad to score the current required checkout
+- "Hold For triple" scoring: holding down a  score buttons lets you quickly add the same dart three times.
+- Support for `Max Rounds` in x01, introducing time or throw-limited matches.
+- Performance and usability improvements across the board, including better handling of player Elo displays and match presets.
 
 ## Changed
-### Cleaner UI**: `Rematch` and `Undo Leg Finish` are now hidden on old legs
-### Improved Badge Visibility: Display darts thrown for certain badges
-### Standardized Scoring: `Around the World` and `Shanghai` now count multipliers as points instead of raw values
+### Less clutter when viewing old matches: `Rematch` and `Undo Leg Finish` buttons are now hidden on old legs.
+### Elo is no longer displayed for players with Elo <1000, keeping leaderboards tidy.
+### For `Around the World` and `Shanghai`, the multiplier now counts as points, aligning these game modes with other standard rules.
+
+## Fixed
+### Corrected player Elo changelog display issues.
+### Fixed issues where some matches wouldn’t start correctly if certain venue configurations were selected.
+### Various minor fixes and tweaks to ensure a smoother experience.
 
 # v2.7.0
 ## General
@@ -85,7 +90,7 @@ Several new customization options have been added:
 [[/images/latest_changes/2.7.0/player_badges.png|Player Badges]]
 A feature that has been planned for a long time is finally here!
 
-Players can now earn badges for various achievements they accomplish when playing darts. Anything from hitting high scores, playing in tournaments and supporting kcapp. 
+Players can now earn badges for various achievements they accomplish when playing darts. Anything from hitting high scores, playing in tournaments and supporting kcapp.
 
 Thanks to [Chmieloo](https://github.com/Chmieloo) for help creating the initial badge template!
 
