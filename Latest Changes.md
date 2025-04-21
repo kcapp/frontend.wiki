@@ -15,6 +15,7 @@ Another new leaderboard page lets you view the top players across various match 
 
 ### New Badge: "Still Reigning"
 [[/images/latest_changes/2.10.0/badge_still_regining.png|Still Reigining Badge]]
+
 The new `"Still Reigning"` badge rewards players who survive a Kill Slayer attempt, proving their worth and dominance. Long live the king!
 
 ## Changed
