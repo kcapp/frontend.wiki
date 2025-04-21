@@ -4,6 +4,25 @@ Changelog for each component can be found here
 * [API](https://github.com/kcapp/api/blob/develop/CHANGELOG.md)
 _________________
 
+# v2.10.0
+## General
+### Reworked Player Progression
+[[/images/latest_changes/2.10.0/player_progression.png|Player Progression]]
+Player progression has been completely reworked! Instead of being grouped by week, legs are now bucketed in chunks (10, 25, 50 or 100), giving a much clearer and more consistent view of a player’s development over time. You can now also filter progression by starting score, `1v1` only or only official matches directly in the frontend, making analysis even more powerful and personalized.
+
+### Leaderboards by Match Type
+Another new leaderboard page lets you view the top players across various match types. Want to know who's dominating Cricket, 501, or Shanghai? Now you can!
+
+### New Badge: "Still Reigning"
+[[/images/latest_changes/2.10.0/badge_still_regining.png|Still Reigining Badge]]
+The new `"Still Reigning"` badge rewards players who survive a Kill Slayer attempt, proving their worth and dominance. Long live the king!
+
+## Changed
+### When switching the match type during setup, the match mode will now default to **`No Sets`** for a smoother experience.
+
+## Fixed
+### Tournaments can now be filtered by location properly again.
+
 # v2.9.0
 ## General
 ### New Leaderboard Page
