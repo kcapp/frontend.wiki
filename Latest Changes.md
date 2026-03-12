@@ -23,6 +23,14 @@ The new `"Still Reigning"` badge rewards players who survive a Kill Slayer attem
 
 ## Fixed
 ### Tournaments can now be filtered by location properly again.
+### `Max Rounds` legs no longer overwrite previous leg results, and the max rounds dialog now correctly shows when a player busts on their last darts.
+### Highest checkout no longer incorrectly includes legs played with `Max Rounds`.
+### Tournament played matches are now sorted to the top of the match list.
+### Fixed an issue where adding a player to a tournament would fail when no more players were available.
+### Bye matches are now excluded from the tournament overview.
+### Tournament playoffs now correctly track the current player.
+### Badge statistics now correctly ignore the current in-progress leg.
+### Fixed display of `170` and `Around the World` statistics.
 
 # v2.9.0
 ## General
